@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ConnectedAnimationAOT (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ConnectedAnimationAOT (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
